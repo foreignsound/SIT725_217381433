@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bookshelf</title>
+  <!-- Compiled and minified CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Custom Style Sheet-->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <nav>
+    <div class="nav-wrapper container">
+      <a href="/" class="brand-logo"><i class="material-icons">book</i>The Bookshelf.</a>
+      <ul id="nav-mobile" class="right hide-on-med-and-down">
+        <li><a target="_blank" href="https://github.com/foreignsound/SIT725_217381433.git">GitHub</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="container">
+    <header class="center-align hero">
+      <p class="eyebrow">YOUR DIGITAL LIBRARY</p>
+      <h1>Discover your next book.</h1>
+    </header>
+    <section aria-labelledby="collection-title">
+      <h2 id="collection-title">Book collection <span id="book-count" class="right"></span></h2>
+      <div class="input-field">
+        <i class="material-icons prefix">search</i>
+        <input id="search" type="search">
+        <label for="search">Search by title, author or category</label>
+      </div>
+      <p id="status" role="status" aria-live="polite">Loading books...</p>
+      <ul id="book-collection" class="collection" aria-label="Books"></ul>
+    </section>
+    <!-- Modal Structure continues on next slide-->
+    <!-- Modal Structure -->
+    <div id="bookModal" class="modal" role="dialog" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <h4 id="modal-title"></h4>
+        <p id="modal-author"></p>
+        <p id="modal-genre"></p>
+        <p id="modal-description"></p>
+      </div>
+      <div class="modal-footer">
+        <button class="modal-close btn-flat">Close</button>
+      </div>
+    </div>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Compiled and minified JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+
+</html>
