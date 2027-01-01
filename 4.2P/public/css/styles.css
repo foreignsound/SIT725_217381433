@@ -1,0 +1,16 @@
+body { background: #f4f3ee; color: #263e36; }
+nav { background: #263e36; }
+main.container { max-width: 850px; }
+.hero { padding: 48px 0 30px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin: 12px 0; font-weight: 500; }
+.eyebrow { letter-spacing: 2px; font-size: .8rem; color: #64786b; }
+h2 { font-size: 1.7rem; }
+#book-count { font-size: 1rem; color: #64786b; }
+.collection { border-radius: 8px; }
+.collection .collection-item.avatar { min-height: 110px; padding: 18px 52px 18px 90px; }
+.collection .collection-item.avatar .circle { width: 48px; height: 70px; border-radius: 3px; object-fit: cover; top: 18px; }
+.collection .collection-item.avatar .title { font-weight: 600; }
+.collection .collection-item p { color: #64786b; margin-top: 4px; }
+.collection .secondary-content { color: #39715c; }
+footer { padding: 28px 0; color: #64786b; font-size: .85rem; }
+@media(max-width:600px) { nav .brand-logo { font-size: 1.4rem; white-space: nowrap; } }
